@@ -1,16 +1,17 @@
-## Hi there 👋
+## 𝑫𝒂𝒓𝒔𝒉𝒂𝒏𝒂 𝑫 𝑺𝒉𝒆𝒏𝒐𝒚
 
-<!--
-**darshanashenoy/darshanashenoy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+*A quiet corner of the internet, built with curiosity, care, and a love for learning.*
 
-Here are some ideas to get you started:
+────────────────────────
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About
+
+A Computer Science student who enjoys learning by building and exploring software development one step at a time. Outside coding, you'll probably find me dancing, listening to music, or learning something new.
+
+────────────────────────
+
+## Let's Connect
+
+[LinkedIn](https://www.linkedin.com/in/darshana-d-shenoy-905736425)
+
+⋆
